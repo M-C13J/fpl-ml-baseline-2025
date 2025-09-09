@@ -1,7 +1,7 @@
 # FPL ML Baseline 2025/26
 
 This project is a **machine learning baseline** for Fantasy Premier League (FPL) 2025/26.  
-It trains a lightweight model on FPL’s public API data to predict **next Gameweek (GW) points**, ranks players by **value (points per million)**, and even suggests **transfers** through a Streamlit web app.
+It trains a lightweight model on FPL’s public API data to predict **next Gameweek (GW) points**, ranks players by **value (points per million)**.
 
 ---
 
